@@ -8,6 +8,7 @@ Original file is located at
 """
 
 name=input("Enter student name:")
+group = input("Enter group name:")
 course=input("Enter course name:")
 try:
   total_class=int(input("Enter total number of classes:"))
